@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Smart Expense Tracker</h1>
+
+    <div class="form">
+      <input type="text" id="title" placeholder="Expense title">
+      <input type="number" id="amount" placeholder="Amount">
+      <select id="category">
+        <option value="">Select category</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+        <option>Other</option>
+      </select>
+      <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <h3>Total Expense: ₹ <span id="total">0</span></h3>
+
+    <ul id="expenseList"></ul>
+
+    <p class="credit">
+      Developed by <strong>Rishav Raj</strong> | Diploma (Computer Science)
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
